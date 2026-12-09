@@ -313,15 +313,43 @@ const AnaAiApp = () => {
                                 </button>
                             </div>
 
-                            {/* Money Map Bootcamp CTA Section */}
+                            {/* The Exit Lab CTA Section */}
                             <div className="mt-16 mb-8 max-w-4xl mx-auto">
                                 <div className="bg-gradient-to-br from-emerald-50 via-white to-teal-50 border-2 border-emerald-200 rounded-2xl p-8 md:p-10 shadow-xl">
                                     <h3 className="text-2xl md:text-3xl font-bold text-slate-900 mb-4 text-center">
                                         Strong start, huh? 👆
                                     </h3>
-                                    <p className="text-slate-700 text-base md:text-lg leading-relaxed mb-10 text-center max-w-2xl mx-auto">
-                                        If you're serious about turning this into reality, you need to dive deep into building and launching a profitable offer stack. That's the proven path to your first $10k—and the <span className="font-bold text-emerald-700">Money Map Bootcamp</span> will show you exactly how to do it.
-                                    </p>
+                                    <div className="text-slate-700 text-base md:text-lg leading-relaxed mb-10 max-w-2xl mx-auto space-y-4">
+                                        <p className="text-center">
+                                            You just answered the question I get asked most: &ldquo;What should I sell?&rdquo;
+                                        </p>
+                                        <p className="text-center font-bold text-slate-900">
+                                            The next one is harder. Will anyone pay for it?
+                                        </p>
+                                        <p className="text-center">
+                                            You find out in <span className="font-bold text-emerald-700">The Exit Lab</span>. 30 days, one task a day from Tue Jan 5, 30 to 60 minutes each.
+                                        </p>
+                                        <p className="text-center">
+                                            By Mon Feb 1 you have an offer, a price, a page and a launch you&rsquo;ve sent.
+                                        </p>
+                                        <ul className="space-y-2 text-left max-w-xl mx-auto">
+                                            <li className="flex gap-3">
+                                                <span className="text-emerald-600 font-bold" aria-hidden="true">✓</span>
+                                                <span><span className="font-semibold text-slate-900">Four live calls with me.</span> I review 3 to 5 people&rsquo;s work on screen each week.</span>
+                                            </li>
+                                            <li className="flex gap-3">
+                                                <span className="text-emerald-600 font-bold" aria-hidden="true">✓</span>
+                                                <span><span className="font-semibold text-slate-900">Ana AI Coach every day,</span> trained on my own methods and case studies.</span>
+                                            </li>
+                                            <li className="flex gap-3">
+                                                <span className="text-emerald-600 font-bold" aria-hidden="true">✓</span>
+                                                <span><span className="font-semibold text-slate-900">HeySevo for 30 days:</span> my 13 AI tools for writing, selling and design.</span>
+                                            </li>
+                                        </ul>
+                                        <p className="text-center">
+                                            It&rsquo;s the order I used to take one newsletter from 12 subscribers to $1.4M in under two years. No sales calls. About two hours a day.
+                                        </p>
+                                    </div>
 
                                     {/* Testimonials Grid */}
                                     <div className="grid md:grid-cols-3 gap-4 mb-10 text-left">
@@ -381,8 +409,8 @@ const AnaAiApp = () => {
                                     </div>
 
                                     <div className="text-center">
-                                        <p className="text-slate-900 font-bold mb-3 text-lg">
-                                            If you're serious about making $10k/month from your creator business, click here now. 👇
+                                        <p className="text-slate-900 font-bold mb-5 text-lg max-w-2xl mx-auto">
+                                            My First Sale Guarantee: do the work, and if you make no sale by Feb 28, 2027, you get every penny back.
                                         </p>
                                         <a
                                             href="https://www.monetisesubstack.com/"
@@ -392,9 +420,12 @@ const AnaAiApp = () => {
                                             data-track-id="ana-ai-offer-flow-bootcamp"
                                             className="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 text-white font-bold px-8 py-4 rounded-xl shadow-lg shadow-emerald-900/20 transition-all hover:scale-105 text-lg"
                                         >
-                                            I'm ready to monetize
+                                            Yes, I want my first sale!
                                             <ArrowRight size={20} />
                                         </a>
+                                        <p className="mt-4 text-sm text-slate-500">
+                                            Doors close Thu Dec 24 at 11:59 pm New York.
+                                        </p>
                                     </div>
                                 </div>
                             </div>

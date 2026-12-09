@@ -63,11 +63,19 @@ export const ExitIntentModal = () => {
                     </div>
 
                     <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mb-4 leading-tight">
-                        Don't leave your <span className="text-emerald-600">$10k/month potential</span> behind.
+                        Don’t leave your offer <span className="text-emerald-600">in a tab</span>.
                     </h2>
 
-                    <p className="text-slate-600 text-lg mb-8 leading-relaxed">
-                        You have the offer stack. But without the <span className="font-semibold text-slate-900">launch strategy</span>, it's just a PDF. The Money Map Bootcamp is the roadmap you need to turn this plan into a 6-figure business.
+                    <p className="text-slate-600 text-lg mb-4 leading-relaxed">
+                        You have the offer stack. On this page, it pays you nothing.
+                    </p>
+
+                    <p className="text-slate-600 text-lg mb-4 leading-relaxed">
+                        <span className="font-semibold text-slate-900">The Exit Lab</span> is 30 days to put it in front of real people, with a price. One task a day from Tue Jan 5. I review 3 to 5 people’s work live every week.
+                    </p>
+
+                    <p className="text-base font-semibold text-slate-900 mb-8">
+                        Do the work. No sale by Feb 28? You get every penny back.
                     </p>
 
                     <div className="space-y-4">
@@ -77,7 +85,7 @@ export const ExitIntentModal = () => {
                             rel="noopener noreferrer"
                             className="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-lg py-4 rounded-xl shadow-lg shadow-emerald-900/10 transition-all hover:scale-[1.02]"
                         >
-                            Yes, Show Me The Roadmap
+                            Yes, I want my first sale!
                             <ArrowRight size={20} />
                         </a>
 
@@ -85,9 +93,13 @@ export const ExitIntentModal = () => {
                             onClick={handleClose}
                             className="text-sm text-slate-400 hover:text-slate-600 underline decoration-slate-300 hover:decoration-slate-500 underline-offset-4 transition-all"
                         >
-                            No thanks, I'll figure it out alone.
+                            No thanks, I’ll keep it as an idea.
                         </button>
                     </div>
+
+                    <p className="mt-6 text-xs text-slate-400 leading-relaxed">
+                        Doors close Thu Dec 24. Individual results vary and are not typical or guaranteed.
+                    </p>
                 </div>
             </div>
         </div>
