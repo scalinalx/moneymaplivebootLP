@@ -1,5 +1,13 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  async redirects() {
+    return [
+      // TEMPORARY (2026-12-09): send the home page and the 10k Launch Lab page to
+      // The Exit Plan program page. Delete these entries to restore both pages.
+      { source: '/', destination: 'https://exitplan.howwegrowtoday.com/program/', permanent: false },
+      { source: '/10k-launch-lab', destination: 'https://exitplan.howwegrowtoday.com/program/', permanent: false },
+    ];
+  },
   images: {
     remotePatterns: [
       {
