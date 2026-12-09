@@ -80,7 +80,7 @@ export const ExitIntentModal = () => {
 
                     <div className="space-y-4">
                         <a
-                            href="https://www.monetisesubstack.com/"
+                            href="https://exitplan.howwegrowtoday.com/program/"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-lg py-4 rounded-xl shadow-lg shadow-emerald-900/10 transition-all hover:scale-[1.02]"

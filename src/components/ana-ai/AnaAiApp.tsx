@@ -315,7 +315,7 @@ const AnaAiApp = () => {
 
                             {/* The Exit Lab CTA Section */}
                             <div className="mt-16 mb-8 max-w-4xl mx-auto">
-                                <div className="bg-gradient-to-br from-emerald-50 via-white to-teal-50 border-2 border-emerald-200 rounded-2xl p-8 md:p-10 shadow-xl">
+                                <div className="bg-gradient-to-br from-emerald-50 via-white to-teal-50 border-2 border-emerald-200 rounded-2xl p-6 md:p-10 shadow-xl">
                                     <h3 className="text-2xl md:text-3xl font-bold text-slate-900 mb-4 text-center">
                                         Strong start, huh? 👆
                                     </h3>
@@ -413,15 +413,19 @@ const AnaAiApp = () => {
                                             My First Sale Guarantee: do the work, and if you make no sale by Feb 28, 2027, you get every penny back.
                                         </p>
                                         <a
-                                            href="https://www.monetisesubstack.com/"
+                                            href="https://exitplan.howwegrowtoday.com/program/"
                                             target="_blank"
                                             rel="noopener noreferrer"
                                             data-track="cta"
                                             data-track-id="ana-ai-offer-flow-bootcamp"
-                                            className="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 text-white font-bold px-8 py-4 rounded-xl shadow-lg shadow-emerald-900/20 transition-all hover:scale-105 text-lg"
+                                            className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 text-white font-bold px-5 md:px-8 py-4 rounded-xl shadow-lg shadow-emerald-900/20 transition-all hover:scale-105 text-base md:text-lg"
                                         >
-                                            Yes, I want my first sale!
-                                            <ArrowRight size={20} />
+                                            <span>
+                                                Yes, I want my first{' '}
+                                                <span className="whitespace-nowrap">
+                                                    sale!&nbsp;<ArrowRight size={20} className="inline -mt-0.5" />
+                                                </span>
+                                            </span>
                                         </a>
                                         <p className="mt-4 text-sm text-slate-500">
                                             Doors close Thu Dec 24 at 11:59 pm New York.
